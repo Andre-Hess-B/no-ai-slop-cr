@@ -1,6 +1,8 @@
 ---
 name: no-ai-slop-cr
 description: Edita textos de negocios en español de Costa Rica para quitarles la "paja" típica de la IA sin perder la voz de quien escribe, o detecta esos patrones sin reescribir. Úsalo cuando alguien quiera un correo, informe, propuesta, comunicado o publicación más claro y directo, o pregunte si un texto suena a IA.
+metadata:
+  version: 1.1.0
 ---
 
 # No AI slop CR
